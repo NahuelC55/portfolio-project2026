@@ -1,0 +1,18 @@
+.navbar {
+  background-color: #9457da;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  color: white;
+}
+
+.nav-link {
+  color: rgb(243, 243, 243);  
+  font-style: italic;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: medium;
+
+}
+.nav-link:hover {
+  color: rgb(177, 130, 221);
+}
